@@ -9,7 +9,6 @@ Still to do:
  - multiple login users
  - show ip address on home screen
  - full-screen (if specified in .env)
- - hide cursor (if specified in .env)
 
 ## autopatzerd
 
