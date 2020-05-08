@@ -9,6 +9,7 @@ Still to do:
  - multiple login users
  - show ip address on home screen
  - full-screen (if specified in .env)
+ - only send op:play to autopatzerd if there is actually a new move (e.g. when a player resigns, don't send a duplicate op:play for the last move that was played)
 
 ## autopatzerd
 
