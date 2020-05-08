@@ -24,3 +24,4 @@ Still to do:
  - Why do the steppers whine at idle?
  - Would a Trinamic silent stepper driver make it run quieter (both at idle and in motion)?
  - Try reversing the polarity on the electromagnet and see what can happen
+ - bottom cover so the wires can't get snagged
