@@ -9,7 +9,6 @@ Still to do:
  - button to go back to home screen to start/join another game
  - keep cursor hidden even on button elements or whatever
  - Fix on-screen "confirm" button? Or make it not a button?
- - display confirm move larger
 
 ## autopatzerd
 
