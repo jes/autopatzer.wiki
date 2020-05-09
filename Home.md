@@ -11,6 +11,7 @@ Still to do:
  - keep cursor hidden all the time instead of only at start
  - A way to gracefully shutdown the pi
  - Fix on-screen "confirm" button? Or make it not a button?
+ - display confirm move larger
 
 ## autopatzerd
 
