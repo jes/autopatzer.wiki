@@ -24,7 +24,6 @@ Still to do:
 ## Board
 
  - Limit switches instead of crash-homing
- - Guards around PCB to stop motors from crashing into it
  - Why do the steppers whine at idle?
  - Would a Trinamic silent stepper driver make it run quieter (both at idle and in motion)?
  - Try reversing the polarity on the electromagnet and see what can happen
