@@ -5,7 +5,6 @@ Still to do:
  - Larger clock
  - Cancel a seek
  - Resign, offer draw, claim draw, claim victory
- - rated games
  - multiple login users
  - show ip address on home screen
  - full-screen (if specified in .env)
