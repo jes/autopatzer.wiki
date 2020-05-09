@@ -2,7 +2,6 @@ Still to do:
 
 ## autopatzerui
 
- - In-progress games auto-refresh
  - Larger clock
  - Cancel a seek
  - Resign, offer draw, claim draw, claim victory
