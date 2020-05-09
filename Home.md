@@ -7,7 +7,7 @@ Still to do:
  - multiple login users
  - detect game end, show state ("Black resigned, white is victorious" etc.)
  - button to go back to home screen to start/join another game
- - keep cursor hidden all the time instead of only at start
+ - keep cursor hidden even on button elements or whatever
  - A way to gracefully shutdown the pi
  - Fix on-screen "confirm" button? Or make it not a button?
  - display confirm move larger
