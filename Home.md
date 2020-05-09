@@ -10,6 +10,7 @@ Still to do:
  - button to go back to home screen to start/join another game
  - keep cursor hidden all the time instead of only at start
  - A way to gracefully shutdown the pi
+ - Fix on-screen "confirm" button? Or make it not a button?
 
 ## autopatzerd
 
