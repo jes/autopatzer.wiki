@@ -7,7 +7,6 @@ Still to do:
  - Cancel a seek
  - Resign, offer draw, claim draw, claim victory
  - multiple login users
- - full-screen (if specified in .env)
  - only send op:play to autopatzerd if there is actually a new move (e.g. when a player resigns, or offers a draw, or if lichess is crazy, don't send a duplicate op:play for the last move that was played); probably we want to compared the new move history with the old one and only send new moves; we don't need to handle the case where history gets rewritten so can just count the length to compare them
  - show gained/lost squares on home screen
  - detect game end, show state ("Black resigned, white is victorious" etc.) with button to go back to home screen to start another game
