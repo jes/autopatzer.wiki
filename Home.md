@@ -13,6 +13,7 @@ Still to do:
  - show gained/lost squares on home screen
  - detect game end, show state ("Black resigned, white is victorious" etc.) with button to go back to home screen to start another game
  - keep cursor hidden instead of only at start
+ - A way to gracefully shutdown the pi
 
 ## autopatzerd
 
