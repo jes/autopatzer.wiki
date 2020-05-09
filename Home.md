@@ -24,4 +24,4 @@ Still to do:
  - Try reversing the polarity on the electromagnet and see what can happen
  - bottom cover so the wires can't get snagged
  - Fix floppy pulley bracket
- - Wiggle motors to make a noise to alert the user that the game has started/ended/etc. ?
+ - TEST wiggling of motors
