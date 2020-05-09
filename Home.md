@@ -2,7 +2,6 @@ Still to do:
 
 ## autopatzerui
 
- - Larger clock
  - Cancel a seek
  - Resign, offer draw, claim draw, claim victory
  - multiple login users
