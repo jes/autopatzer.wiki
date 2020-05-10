@@ -12,7 +12,6 @@ Still to do:
 
 ## autopatzerd
 
- - en passant input
  - Serial port doesn't always work at first?
  - rfb: make the king do a victory dance
 
