@@ -24,4 +24,3 @@ Still to do:
  - Try reversing the polarity on the electromagnet and see what can happen
  - bottom cover so the wires can't get snagged
  - Fix floppy pulley bracket
- - TEST wiggling of motors
