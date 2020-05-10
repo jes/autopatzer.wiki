@@ -8,7 +8,7 @@ Still to do:
  - detect game end, show state ("Black resigned, white is victorious" etc.)
  - button to go back to home screen to start/join another game
  - keep cursor hidden even on button elements or whatever
- - Fix on-screen "confirm" button? Or make it not a button?
+ - TEST whether on-screen "confirm" button works; if not, make it not a button because op:button is fine
 
 ## autopatzerd
 
