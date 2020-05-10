@@ -3,6 +3,7 @@ Still to do:
 ## autopatzerui
 
  - Cancel a seek
+ - Cancel the "create a seek" window to get back to homescreen (e.g. to power off the pi, or choose an existing game instead)
  - Resign, offer draw, claim draw, claim victory
  - detect game end, show state ("Black resigned, white is victorious" etc.)
  - detect game aborted and show user
