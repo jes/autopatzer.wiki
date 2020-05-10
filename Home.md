@@ -4,7 +4,6 @@ Still to do:
 
  - Cancel a seek
  - Resign, offer draw, claim draw, claim victory
- - multiple login users
  - detect game end, show state ("Black resigned, white is victorious" etc.)
  - button to go back to home screen to start/join another game
  - keep cursor hidden even on button elements or whatever
