@@ -56,7 +56,7 @@ From https://github.com/ornicar/lila/blob/master/ui/game/src/status.ts
  - noStart
  - variantEnd
 
-We should probably check for game ended by `status != "started"` rather than trying to enumerate every possible status. We could just display the status on-screen in the event that we don't recognise it.
+We should probably check for game ended by `status != "created" && status != "started"` rather than trying to enumerate every possible status. We could just display the status on-screen in the event that we don't recognise it.
 
 ## winner
 
