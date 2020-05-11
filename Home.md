@@ -9,6 +9,7 @@ Still to do:
  - button to go back to home screen to start/join another game
  - keep cursor hidden even on button elements or whatever
  - fix glitchy clocks
+ - show "Accept draw" instead of "Offer draw" if we have an active draw offer
 
 ## autopatzerd
 
