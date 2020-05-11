@@ -26,3 +26,36 @@ Still to do:
  - Try reversing the polarity on the electromagnet and see what can happen
  - bottom cover so the wires can't get snagged
  - Fix floppy pulley bracket
+
+# gameState fields
+
+## moves
+
+List of moves of the game, in UCI format.
+
+## wtime, btime, winc, binc
+
+Time and increment for white and black players, measured in milliseconds.
+
+## wdraw, bdraw
+
+True if the white or black user, respectively, has offered a draw.
+
+## status
+
+Possible values:
+
+ - started
+ - mate
+ - outoftime
+ - resign
+
+We should probably check for game ended by status!=started rather than trying to enumerate every possible status. We could just display the status in the event that we don't recognise it.
+
+## winner
+
+Either "white" or "black", once the game has ended.
+
+## More
+
+What does it look like if you get the "claim draw" or "claim victory" buttons? What does it look like when game is aborted?
