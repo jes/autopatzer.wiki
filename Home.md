@@ -56,6 +56,13 @@ We should probably check for game ended by status!=started rather than trying to
 
 Either "white" or "black", once the game has ended.
 
+## rematch
+
+Not sure what value this field will have. Presumably some indication that the other player has offered a rematch? From lichess code:
+
+    .add("rematch" -> rematches.of(game.id))
+
+
 ## More
 
 What does it look like when the game is drawn?
