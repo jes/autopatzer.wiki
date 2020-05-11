@@ -13,7 +13,6 @@ Still to do:
 ## autopatzerd
 
  - Serial port doesn't always work at first?
- - rfb: make the king do a victory dance
 
 ## Board
 
