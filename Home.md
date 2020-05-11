@@ -58,4 +58,8 @@ Either "white" or "black", once the game has ended.
 
 ## More
 
-What does it look like if you get the "claim draw" or "claim victory" buttons? What does it look like when game is aborted?
+What does it look like when the game is drawn?
+
+What does it look like if you get the "claim draw" or "claim victory" buttons?
+
+What does it look like when game is aborted?
