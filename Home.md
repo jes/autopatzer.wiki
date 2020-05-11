@@ -5,13 +5,10 @@ Still to do:
  - Cancel a seek
  - Cancel the "create a seek" window to get back to homescreen (e.g. to power off the pi, or choose an existing game instead)
  - Resign, offer draw, claim draw, claim victory
- - detect game end, show state ("Black resigned, white is victorious" etc.)
- - detect game aborted and show user
+ - detect game aborted and show user (waiting on https://github.com/ornicar/lila/issues/6599)
  - button to go back to home screen to start/join another game
  - keep cursor hidden even on button elements or whatever
- - TEST whether on-screen "confirm" button works; if not, make it not a button because op:button is fine
  - fix glitchy clocks
- - why is round-trip-time to lichess so slow?
 
 ## autopatzerd
 
