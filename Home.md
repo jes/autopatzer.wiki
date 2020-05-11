@@ -45,12 +45,22 @@ True if the white or black user, respectively, has offered a draw.
 
 Possible values:
 
- - started
- - mate
- - outoftime
- - resign
+From https://github.com/ornicar/lila/blob/master/ui/game/src/status.ts
 
-We should probably check for game ended by status!=started rather than trying to enumerate every possible status. We could just display the status in the event that we don't recognise it.
+ - created
+ - started
+ - aborted
+ - mate
+ - resign
+ - stalemate
+ - timeout
+ - draw
+ - outoftime
+ - cheat
+ - noStart
+ - variantEnd
+
+We should probably check for game ended by `status != "started"` rather than trying to enumerate every possible status. We could just display the status on-screen in the event that we don't recognise it.
 
 ## winner
 
@@ -58,15 +68,8 @@ Either "white" or "black", once the game has ended.
 
 ## rematch
 
-Not sure what value this field will have. Presumably some indication that the other player has offered a rematch? From lichess code:
-
-    .add("rematch" -> rematches.of(game.id))
-
+Not sure what value this field will have. Presumably some indication that the other player has offered a rematch? 
 
 ## More
 
-What does it look like when the game is drawn?
-
 What does it look like if you get the "claim draw" or "claim victory" buttons?
-
-What does it look like when game is aborted?
