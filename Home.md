@@ -4,9 +4,8 @@ Still to do:
 
  - Cancel a seek
  - Cancel the "create a seek" window to get back to homescreen (e.g. to power off the pi, or choose an existing game instead)
- - Resign, offer draw, claim draw, claim victory
+ - claim draw, claim victory
  - detect game aborted and show user (waiting on https://github.com/ornicar/lila/issues/6599)
- - button to go back to home screen to start/join another game
  - keep cursor hidden even on button elements or whatever
  - fix glitchy clocks
  - show "Accept draw" instead of "Offer draw" if we have an active draw offer (i.e. if we're white, gameState message has bdraw=true); note draw offers can be rescinded so this needs to be able to change in both directions
