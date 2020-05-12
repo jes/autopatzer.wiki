@@ -12,8 +12,6 @@ Still to do:
 
 ## autopatzerd
 
- - Serial port doesn't always work at first?
- - Boot up to working full-screen GUI with no interaction
  - ARP thing?
 
 ## Board
