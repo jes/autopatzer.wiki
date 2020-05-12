@@ -7,7 +7,6 @@ Still to do:
  - claim draw, claim victory
  - keep cursor hidden even on button elements or whatever
  - show "Accept draw" instead of "Offer draw" if we have an active draw offer (i.e. if we're white, gameState message has bdraw=true); note draw offers can be rescinded so this needs to be able to change in both directions
- - sweetalert confirmatiom of "power off"
  - show rating change after end of game
 
 ## autopatzerd
